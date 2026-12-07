@@ -1,0 +1,10 @@
+out/
+target/
+logs/
+*.log
+*.jar
+data/*.mv.db
+data/*.trace.db
+dependency-reduced-pom.xml
+appointments.txt
+
